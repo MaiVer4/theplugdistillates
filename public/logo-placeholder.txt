@@ -1,0 +1,12 @@
+INSTRUCCIONES PARA AGREGAR TU LOGO:
+
+1. Coloca tu logo en esta carpeta (/public/)
+2. Renómbralo a "logo.png" (o "logo.jpg" o "logo.svg")
+3. El logo aparecerá automáticamente en el Header
+
+Recomendaciones:
+- Tamaño: 200x200 píxeles o mayor
+- Formato: PNG con fondo transparente (ideal)
+- Peso: Máximo 500KB
+
+Si no agregas un logo, se mostrará el diseño de gradiente verde por defecto.

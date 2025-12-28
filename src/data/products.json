@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Premium THC Oil - Sativa",
+    "category": "Destilados Importados",
+    "price": 89900,
+    "description": "Aceite de THC premium importado, ideal para uso medicinal y recreativo. Concentración al 85%. Producido bajo estrictos estándares de calidad.",
+    "image": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?w=800",
+    "stock": 25,
+    "featured": true,
+    "rating": 4.8,
+    "reviews": 124
+  },
+  {
+    "id": "prod_2",
+    "name": "Batería Vape 510",
+    "category": "Baterías",
+    "price": 45000,
+    "description": "Batería recargable compatible con cartuchos 510. 3 niveles de temperatura ajustables. Incluye cable USB-C y garantía de 6 meses.",
+    "image": "https://images.unsplash.com/photo-1611532736573-9f1fa6b9c98b?w=800",
+    "stock": 50,
+    "featured": false,
+    "rating": 4.5,
+    "reviews": 89
+  },
+  {
+    "id": "prod_3",
+    "name": "Vape Desechable - Indica",
+    "category": "Desechables",
+    "price": 65000,
+    "description": "Vape desechable de 1ml, cepa Indica pura. 300+ inhalaciones aproximadas. Perfecto para relajación y descanso.",
+    "image": "https://images.unsplash.com/photo-1549829267-98738382cf47?w=800",
+    "stock": 40,
+    "featured": true,
+    "rating": 4.7,
+    "reviews": 156
+  },
+  {
+    "id": "prod_4",
+    "name": "Aceite THC Nacional - Híbrido",
+    "category": "Destilados Nacionales",
+    "price": 75000,
+    "description": "Aceite producido localmente, cepa híbrida balanceada. Concentración al 80%. Producto 100% colombiano de alta calidad.",
+    "image": "https://images.unsplash.com/photo-1585663927731-58108cb97081?w=800",
+    "stock": 30,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 98
+  },
+  {
+    "id": "prod_5",
+    "name": "Kit Completo Vape",
+    "category": "Baterías",
+    "price": 120000,
+    "description": "Kit completo: batería premium, cargador USB-C, estuche protector y manual. Todo lo que necesitas para comenzar.",
+    "image": "https://images.unsplash.com/photo-1579031005194-8e63e0b97c9c?w=800",
+    "stock": 15,
+    "featured": true,
+    "rating": 4.9,
+    "reviews": 203
+  },
+  {
+    "id": "prod_6",
+    "name": "Cartucho Recargable Cerámica",
+    "category": "Desechables",
+    "price": 35000,
+    "description": "Cartucho recargable con bobina de cerámica. Compatible con aceites y destilados. Fácil de limpiar y mantener.",
+    "image": "https://images.unsplash.com/photo-1549887534-1541e9326642?w=800",
+    "stock": 60,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 67
+  }
+]
